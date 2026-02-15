@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/login.css">
+    <title>Login Page</title>
+</head>
+<body>
+
+    <nav class="navbar">
+  <!-- Logo + Name -->
+  <div class="brand">
+    <img src="images/logo.png" alt="Logo">
+  </div>
+
+  <!-- Toggle -->
+  <input type="checkbox" id="menu-toggle">
+
+  <!-- Hamburger -->
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <!-- Menu -->
+  <ul class="nav-links">
+    <li><a href="index.html">STUDENT LOGIN</a></li>
+  </ul>
+</nav>
+<!-- Login Page -->
+    <div class="container">
+        <form class="login-form" onsubmit="login(event)">
+            <h1>Admin Login</h1>
+            <label for="studentname">Username:</label>
+            <input type="text" id="username" name="username" required>
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    <script src="JavaScript/admin login.js"></script>
+</body>
+</html>

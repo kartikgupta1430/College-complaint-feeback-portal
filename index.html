@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Login</title>
+<link rel="stylesheet" href="CSS/login.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="brand">
+<img src="images/logo.png" alt="Logo">
+</div>
+  <ul class="nav-links">
+    <li><a href="admin login.html">ADMIN LOGIN</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+<form class="login-form" onsubmit="login(event)">
+<h1>Student Login</h1>
+
+<label>Username</label>
+<input type="text" id="username" required>
+
+<label>Password</label>
+<input type="password" id="password" required>
+
+<p>Don't have account? <a href="register.html">Register</a></p>
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+
+<script src="JavaScript/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Complaint Portal</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+<nav class="nav">
+    <p class="brand">Student Complain Portal</p>
+    <ul class="nav-links">
+        <li><a href="index.html">logout</a></li>
+</nav>
+
+<div class="stats">
+Complaint: <span id="total"></span> |
+Resolved: <span id="resolved"></span> |
+Pending: <span id="pending"></span>
+</div>
+
+<div class="form-box">
+
+<input id="name" placeholder="Student Name">
+<input id="mobile" placeholder="Mobile No">
+<input id="enroll" placeholder="Enrollment No">
+
+<select id="faculty">
+<option>AIML</option>
+<option>COMPUTER</option>
+<option>DATA</option>
+<option>IT</option>
+<option>CIVIL</option>
+<option>OTHER</option>
+</select>
+
+<select id="type">
+<option>FY</option>
+<option>SY</option>
+<option>TY</option>
+<option>LY</option>
+</select>
+
+
+<select id="Complaint Category">
+<option>Academic Issue</option>
+<option>Facilities</option>
+<option>Hostel</option>
+<option>Transport</option>
+<option>Marks / Exam</option>
+<option>Other</option>
+</select> 
+
+
+<textarea id="complaint" placeholder="Complaint"></textarea>
+
+<button onclick="addComplaint()">Submit</button>
+
+</div>
+
+<h3>My Complaints</h3>
+<div id="list"></div>
+
+<script src="JavaScript/student.js"></script>
+</body>
+</html>
